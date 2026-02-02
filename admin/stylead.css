@@ -1,0 +1,389 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    color: white;
+}
+.container {
+    display: flex;
+}
+.navbar {
+    background-color: #15283c;
+    color: #fff;
+    z-index: 11;
+    box-shadow: 0 0 3px 0px rgba(0, 0, 0, 0.4);
+    width: 70px;
+    background-image: url(../pictures/pattern_h.png);
+    background-size: cover;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    min-height: 100vh;
+    overflow: hidden;
+    transition: .6s;
+}
+.navbar:hover{
+    width: 230px;
+}
+.h:hover,
+.addterains:hover,
+.hout:hover,
+.hlog:hover{
+    background-color: #026067d4;
+}
+.numrows{
+    background-color: red;
+    border-radius: 22%;
+    width: 16px;
+    color: white;
+    text-align: center;
+    display: inline-block;
+}
+.hlog , .hout{
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 10px;
+    transition: .6s;
+    border-radius: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.hlog img{
+  margin-left: -8px;
+}
+.hlog img{
+  gap: 30px;
+}
+.admin-information {
+    display: flex;
+    align-items: cenetr;
+    color: white;
+    margin: 10px;
+    padding-top: 16px;
+    gap: 10px;
+}
+.admin-information p {
+    text-transform: lowercase;
+    translate: -73px 26px;
+}
+button{
+    background-color: transparent;
+    text-align: left;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    outline: 0;
+    text-transform: uppercase;
+     cursor: pointer;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+
+}
+.h,
+.addterains {
+    margin-top: 20px;
+    margin-left: 6px;
+    padding: 10px;
+    transition: .6s;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.abn{
+    margin-top: 40px;
+}
+.header-dashboard {
+    background-color: #15283c;
+    color: #fff;
+    z-index: 11;
+    box-shadow: 0 0 3px 0px rgba(0, 0, 0, 0.4);
+    background-image: url(pictures/layout_img/pattern_h.png);
+    background-size: cover;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+#notification img {
+    margin-top: 4px;
+    cursor: pointer;
+}
+#name-admin {
+    margin: 10px 40px 10px 10px;
+}
+#name-admin div {
+    display: flex;
+}
+#name-admin p {
+    translate: 40px -12px;
+}
+#img-logo img {
+    width: 67px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#prt {
+    background-image: url(../pictures/akin-cakiner-nkUFXi0JSX8-unsplash.jpg);
+    background-size: cover;
+    color: black;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: block;
+}
+.box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.terain-inf,
+.utilisateur,
+.gains,
+.reservation {
+    background-image: url(../pictures/istockphoto1.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    width: 23%;
+    height: 50vh;
+    margin: 108px 23px 15px 19px;
+}
+
+.terain-inf div,
+.utilisateur div,
+.gains div,
+.reservation div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.terain-inf h3,
+.utilisateur h3,
+.gains h3,
+.reservation h3 {
+    text-align: center;
+}
+.terain-inf img,
+.utilisateur img,
+.gains img,
+.reservation img {
+    width: 110px;
+    border-radius: 20px;
+    padding: 15px;
+}
+.terain-inf img {
+    padding-top: 30px;
+}
+
+/*  start style de add terains */
+#addadmins {
+    color: black;
+    background-image: url(../pictures/sport-football-arena-photography.jpg);
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+#box-form {
+    background-color: #fffcfcd1;
+    border-radius: 17px;
+    padding: 20px;
+    height: 60vh;
+    width: 450px;
+    display: flex;
+    justify-content: center;
+}
+#box-form form {
+    margin-top: 26px;
+}
+.box-content input {
+    padding: 7px;
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    margin: 15px;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+    font-size: 17px;
+    outline: 0;
+    color: black;
+}
+.box-content label {
+    color: black;
+}
+.box-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+#btnajouter {
+    padding: 10px;
+    background-color: black;
+    border: none;
+    border-radius: 25px;
+    width: 160px;
+    transition: .5s;
+}
+#btnajouter:hover , #btnterrains:hover{
+    transform: translateY(-4px);
+    background-color: orange;
+    cursor: pointer;
+}
+.numrows{
+    background-color: red;
+    border-radius: 22%;
+    width: 16px;
+    color: white;
+    text-align: center;
+    display: inline-block;
+}
+.h ,  .addterains , .hloh , .hout{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+/* start style add admins */
+#addterains{
+    color: white;
+    /* background-image: url(../pictures/beautiful-shot-annapurna-mountains-nepal-himalaya-annapurna-base-camp.jpg);
+    background-size: cover; */
+    background-color: #121218;
+    width: 100%;
+    display: none;
+}
+.aud{
+    /* #fefefe8c */
+    background-color:#fefefeba;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 20px;
+    opacity: 0.9;
+    width: 95%;
+}
+.box-terrain{
+    margin: 0;
+}
+.form-terain{
+    display: flex;
+    margin: 30px 10px 0px 30px;
+}
+.box-terrain label{
+    color: black;
+}
+.box-terrain input{
+   margin: 10px;
+   padding: 7px;
+   border-radius: 20px;
+   font-size: 17px;
+   outline: 0;
+   color: black;
+   background: #ffffff;
+   border: none;
+}
+.box-terrain .btn-admin{
+    margin: 10px;
+}
+#btnterrains{
+    padding: 10px;
+    background-color: black;
+    border: none;
+    border-radius: 25px;
+    width: 160px;
+    transition: .5s;
+    margin: 28px;
+    cursor: pointer;
+}
+.update{
+    display: none;
+}
+/* end style add admins */
+.btn-admin{
+    display: flex;
+    justify-content: center;
+}
+#btnadmin{
+    padding: 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: black;
+    transition: .5s;
+    cursor: pointer;
+    width: 140px;
+    font-weight: 600;
+    font-size: 15px;
+}
+#btnadmin:hover{
+    background-color: orange;
+    transform: translateY(-3px);
+}
+/*  style dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown-content {
+    margin-top: 10px;
+    display: none;
+    position: absolute;
+    background-color: transparent;
+    overflow: auto;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    border: none;
+    width: 200px;
+    margin-left: -55px;
+}
+.dropdown-content button{
+    color: black;
+    color: white;
+    margin-top: 10px;
+    padding: 10px;
+    text-decoration: none;
+    display: block;
+    text-transform: capitalize;
+    transition: .6s;
+}
+.dropdown-content button:hover{
+    border-bottom: solid 1px white;
+    margin-left: 8px;
+}
+.updatenav1{
+    margin-top: 110px;
+}
+.updatenav{
+    margin-top:10px;
+}
+.show {display: block;}
+
+  /* style  crud terrain */
+.table table{
+    width:95%;
+    margin: 10px;
+    border-collapse: collapse;
+}
+.table table td,th{
+    color: black;
+    padding: 8px;
+    border-bottom: solid 1px black;
+}
+td{
+    text-align: center;
+}
+.update , .delete{
+    background-color: black;
+    border: none;
+    border-radius: 25px;
+    padding: 6px;
+    text-transform: capitalize;
+    transition: .6s;
+}
+.update:hover , .delete:hover{
+    background-color: orange;
+}
+
